@@ -1,0 +1,894 @@
+# Copyright (C) 2026 Freelancer Martin
+# This file is distributed under the GPL-2.0+.
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"POT-Creation-Date: 2026-12-29T07:21:59+00:00\n"
+"Project-Id-Version: Rebel Slider 1.5.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/rebel-slider\n"
+"X-Domain: rebel-slider\n"
+"X-Generator: WP-CLI 3.0.1\n"
+
+#. Plugin Name of the plugin
+#: rebel-slider.php:15
+msgid "Rebel Slider"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: rebel-slider.php:16
+msgid "https://wordpress.org/plugins/rebel-slider/"
+msgstr ""
+
+#. Description of the plugin
+#: rebel-slider.php:17
+msgid "Responsive image sliders with text, buttons and transitions. Add images, choose a look, paste a shortcode."
+msgstr ""
+
+#. Author of the plugin
+#: rebel-slider.php:21
+msgid "Freelancer Martin"
+msgstr ""
+
+#. Author URI of the plugin
+#: rebel-slider.php:22
+msgid "https://freelancermartin.com"
+msgstr ""
+
+#: admin/class-rebel-slider-admin.php:70
+msgctxt "Post Type General Name"
+msgid "Sliders"
+msgstr ""
+
+#: admin/class-rebel-slider-admin.php:71
+msgctxt "Post Type Singular Name"
+msgid "Slider"
+msgstr ""
+
+#: admin/class-rebel-slider-admin.php:72
+#: admin/class-rebel-slider-admin.php:73
+#: admin/class-rebel-slider-admin.php:74
+msgid "Sliders"
+msgstr ""
+
+#: admin/class-rebel-slider-admin.php:75
+msgid "Sliders:"
+msgstr ""
+
+#: admin/class-rebel-slider-admin.php:76
+msgid "All Sliders"
+msgstr ""
+
+#: admin/class-rebel-slider-admin.php:77
+#: admin/class-rebel-slider-admin.php:78
+msgid "Add New Slider"
+msgstr ""
+
+#: admin/class-rebel-slider-admin.php:79
+msgid "New Slider"
+msgstr ""
+
+#: admin/class-rebel-slider-admin.php:80
+msgid "Edit Slider"
+msgstr ""
+
+#: admin/class-rebel-slider-admin.php:81
+msgid "Update Slider"
+msgstr ""
+
+#: admin/class-rebel-slider-admin.php:82
+msgid "View Slider"
+msgstr ""
+
+#: admin/class-rebel-slider-admin.php:83
+msgid "Search Sliders"
+msgstr ""
+
+#: admin/class-rebel-slider-admin.php:84
+msgid "Not found"
+msgstr ""
+
+#: admin/class-rebel-slider-admin.php:85
+msgid "Not found in Trash"
+msgstr ""
+
+#: admin/class-rebel-slider-admin.php:86
+msgid "Featured Image"
+msgstr ""
+
+#: admin/class-rebel-slider-admin.php:87
+msgid "Set featured image"
+msgstr ""
+
+#: admin/class-rebel-slider-admin.php:88
+msgid "Remove featured image"
+msgstr ""
+
+#: admin/class-rebel-slider-admin.php:89
+msgid "Use as featured image"
+msgstr ""
+
+#: admin/class-rebel-slider-admin.php:90
+msgid "Insert into item"
+msgstr ""
+
+#: admin/class-rebel-slider-admin.php:91
+msgid "Uploaded to this item"
+msgstr ""
+
+#: admin/class-rebel-slider-admin.php:92
+msgid "Items list"
+msgstr ""
+
+#: admin/class-rebel-slider-admin.php:93
+msgid "Items list navigation"
+msgstr ""
+
+#: admin/class-rebel-slider-admin.php:94
+msgid "Filter items list"
+msgstr ""
+
+#: admin/class-rebel-slider-admin.php:97
+msgid "slider"
+msgstr ""
+
+#: admin/class-rebel-slider-admin.php:98
+msgid "Image sliders"
+msgstr ""
+
+#: admin/class-rebel-slider-options.php:32
+msgid "Live Preview"
+msgstr ""
+
+#: admin/class-rebel-slider-options.php:33
+msgid "Slider settings"
+msgstr ""
+
+#: admin/class-rebel-slider-options.php:34
+msgid "Show this slider"
+msgstr ""
+
+#: admin/class-rebel-slider-options.php:35
+msgid "Feedback"
+msgstr ""
+
+#: admin/class-rebel-slider-options.php:60
+msgid "Select slide image"
+msgstr ""
+
+#: admin/class-rebel-slider-options.php:61
+msgid "Use this image"
+msgstr ""
+
+#: admin/class-rebel-slider-options.php:62
+msgid "Select images for new slides"
+msgstr ""
+
+#: admin/class-rebel-slider-options.php:63
+msgid "Add slides"
+msgstr ""
+
+#: admin/class-rebel-slider-options.php:66
+#: admin/class-rebel-slider-options.php:574
+msgid "Choose image"
+msgstr ""
+
+#: admin/class-rebel-slider-options.php:67
+msgid "Change image"
+msgstr ""
+
+#. translators: %d: slide number
+#: admin/class-rebel-slider-options.php:69
+#, php-format
+msgid "Slide %d"
+msgstr ""
+
+#: admin/class-rebel-slider-options.php:70
+msgid "Remove this slide?"
+msgstr ""
+
+#: admin/class-rebel-slider-options.php:71
+msgid "Applied to all slides"
+msgstr ""
+
+#: admin/class-rebel-slider-options.php:72
+msgid "Copied!"
+msgstr ""
+
+#: admin/class-rebel-slider-options.php:73
+#: admin/class-rebel-slider-options.php:668
+msgid "Copy"
+msgstr ""
+
+#: admin/class-rebel-slider-options.php:74
+#: admin/class-rebel-slider-options.php:658
+msgid "Play slider"
+msgstr ""
+
+#: admin/class-rebel-slider-options.php:75
+msgid "Back to this slide"
+msgstr ""
+
+#: admin/class-rebel-slider-options.php:76
+msgid "Preview could not be loaded."
+msgstr ""
+
+#: admin/class-rebel-slider-options.php:88
+#: admin/class-rebel-slider-options.php:136
+msgid "Playback"
+msgstr ""
+
+#: admin/class-rebel-slider-options.php:89
+#: admin/class-rebel-slider-options.php:219
+msgid "Text style"
+msgstr ""
+
+#: admin/class-rebel-slider-options.php:90
+msgid "Arrows & dots"
+msgstr ""
+
+#: admin/class-rebel-slider-options.php:124
+msgid "Always"
+msgstr ""
+
+#: admin/class-rebel-slider-options.php:125
+msgid "Only on mouse over"
+msgstr ""
+
+#: admin/class-rebel-slider-options.php:126
+msgid "Never"
+msgstr ""
+
+#: admin/class-rebel-slider-options.php:129
+msgid "On click"
+msgstr ""
+
+#: admin/class-rebel-slider-options.php:130
+msgid "On mouse over"
+msgstr ""
+
+#: admin/class-rebel-slider-options.php:132
+msgid "px"
+msgstr ""
+
+#: admin/class-rebel-slider-options.php:140
+msgid "Autoplay"
+msgstr ""
+
+#: admin/class-rebel-slider-options.php:143
+#: admin/class-rebel-slider-options.php:155
+#: admin/class-rebel-slider-options.php:189
+msgid "Off"
+msgstr ""
+
+#: admin/class-rebel-slider-options.php:144
+msgid "Never stops"
+msgstr ""
+
+#: admin/class-rebel-slider-options.php:145
+msgid "Stops at the last slide"
+msgstr ""
+
+#: admin/class-rebel-slider-options.php:146
+msgid "Stops when the slider is clicked"
+msgstr ""
+
+#: admin/class-rebel-slider-options.php:147
+msgid "Stops when the visitor changes slides"
+msgstr ""
+
+#: admin/class-rebel-slider-options.php:148
+msgid "Stops on click or slide change"
+msgstr ""
+
+#: admin/class-rebel-slider-options.php:152
+msgid "Pause while the mouse is over the slider"
+msgstr ""
+
+#: admin/class-rebel-slider-options.php:156
+msgid "On computers"
+msgstr ""
+
+#: admin/class-rebel-slider-options.php:157
+msgid "On touch devices"
+msgstr ""
+
+#: admin/class-rebel-slider-options.php:158
+msgid "On all devices"
+msgstr ""
+
+#: admin/class-rebel-slider-options.php:159
+msgid "On computers, also stop a running animation"
+msgstr ""
+
+#: admin/class-rebel-slider-options.php:160
+msgid "On touch devices, also stop a running animation"
+msgstr ""
+
+#: admin/class-rebel-slider-options.php:161
+msgid "On all devices, also stop a running animation"
+msgstr ""
+
+#: admin/class-rebel-slider-options.php:164
+msgid "Time per slide"
+msgstr ""
+
+#: admin/class-rebel-slider-options.php:165
+msgid "Swipe time"
+msgstr ""
+
+#: admin/class-rebel-slider-options.php:165
+msgid "For moving by hand and slides without a transition"
+msgstr ""
+
+#: admin/class-rebel-slider-options.php:167
+msgid "After the last slide"
+msgstr ""
+
+#: admin/class-rebel-slider-options.php:170
+msgid "Start over"
+msgstr ""
+
+#: admin/class-rebel-slider-options.php:171
+msgid "Rewind"
+msgstr ""
+
+#: admin/class-rebel-slider-options.php:172
+msgid "Stop"
+msgstr ""
+
+#: admin/class-rebel-slider-options.php:178
+msgid "Slide direction"
+msgstr ""
+
+#: admin/class-rebel-slider-options.php:181
+#: admin/class-rebel-slider-options.php:190
+msgid "Horizontal"
+msgstr ""
+
+#: admin/class-rebel-slider-options.php:182
+#: admin/class-rebel-slider-options.php:191
+msgid "Vertical"
+msgstr ""
+
+#: admin/class-rebel-slider-options.php:186
+msgid "Dragging and swiping"
+msgstr ""
+
+#: admin/class-rebel-slider-options.php:192
+msgid "Both directions"
+msgstr ""
+
+#: admin/class-rebel-slider-options.php:198
+msgid "Images"
+msgstr ""
+
+#: admin/class-rebel-slider-options.php:202
+msgid "Image fit"
+msgstr ""
+
+#: admin/class-rebel-slider-options.php:205
+msgid "Stretch to fill the slide"
+msgstr ""
+
+#: admin/class-rebel-slider-options.php:206
+msgid "Cover the slide (crops edges)"
+msgstr ""
+
+#: admin/class-rebel-slider-options.php:207
+msgid "Show the whole image"
+msgstr ""
+
+#: admin/class-rebel-slider-options.php:208
+msgid "Whole image, never enlarged"
+msgstr ""
+
+#: admin/class-rebel-slider-options.php:209
+msgid "Actual size"
+msgstr ""
+
+#: admin/class-rebel-slider-options.php:214
+msgid "Slide width"
+msgstr ""
+
+#: admin/class-rebel-slider-options.php:214
+msgid "0 = full slider width (1300 px)"
+msgstr ""
+
+#: admin/class-rebel-slider-options.php:215
+msgid "Slide height"
+msgstr ""
+
+#: admin/class-rebel-slider-options.php:215
+msgid "0 = full slider height (600 px)"
+msgstr ""
+
+#: admin/class-rebel-slider-options.php:220
+msgid "For slides with a text design. Applies to all slides of this slider."
+msgstr ""
+
+#: admin/class-rebel-slider-options.php:222
+msgid "Font"
+msgstr ""
+
+#: admin/class-rebel-slider-options.php:222
+msgid "Empty = the font of your theme"
+msgstr ""
+
+#: admin/class-rebel-slider-options.php:224
+msgid "Weight"
+msgstr ""
+
+#: admin/class-rebel-slider-options.php:227
+msgid "Light (300)"
+msgstr ""
+
+#: admin/class-rebel-slider-options.php:228
+msgid "Normal (400)"
+msgstr ""
+
+#: admin/class-rebel-slider-options.php:229
+msgid "Medium (500)"
+msgstr ""
+
+#: admin/class-rebel-slider-options.php:230
+msgid "Semi-bold (600)"
+msgstr ""
+
+#: admin/class-rebel-slider-options.php:231
+msgid "Bold (700)"
+msgstr ""
+
+#: admin/class-rebel-slider-options.php:232
+msgid "Black (900)"
+msgstr ""
+
+#: admin/class-rebel-slider-options.php:235
+msgid "Title size"
+msgstr ""
+
+#: admin/class-rebel-slider-options.php:236
+msgid "Description and button size"
+msgstr ""
+
+#: admin/class-rebel-slider-options.php:238
+msgid "Style"
+msgstr ""
+
+#: admin/class-rebel-slider-options.php:241
+#: admin/class-rebel-slider-options.php:249
+msgid "Normal"
+msgstr ""
+
+#: admin/class-rebel-slider-options.php:242
+msgid "Italic"
+msgstr ""
+
+#: admin/class-rebel-slider-options.php:246
+msgid "Letters"
+msgstr ""
+
+#: admin/class-rebel-slider-options.php:250
+msgid "Small capitals"
+msgstr ""
+
+#: admin/class-rebel-slider-options.php:253
+msgid "Text color"
+msgstr ""
+
+#: admin/class-rebel-slider-options.php:254
+msgid "Box behind the text"
+msgstr ""
+
+#: admin/class-rebel-slider-options.php:259
+msgid "Arrows"
+msgstr ""
+
+#: admin/class-rebel-slider-options.php:265
+msgid "Dots"
+msgstr ""
+
+#: admin/class-rebel-slider-options.php:269
+msgid "Show dots"
+msgstr ""
+
+#: admin/class-rebel-slider-options.php:272
+msgid "No dots"
+msgstr ""
+
+#: admin/class-rebel-slider-options.php:273
+msgid "Bottom, in a row"
+msgstr ""
+
+#: admin/class-rebel-slider-options.php:274
+msgid "Right side, in a column"
+msgstr ""
+
+#: admin/class-rebel-slider-options.php:277
+#: admin/class-rebel-slider-options.php:300
+msgid "Visible"
+msgstr ""
+
+#: admin/class-rebel-slider-options.php:278
+#: admin/class-rebel-slider-options.php:301
+msgid "Changes the slide"
+msgstr ""
+
+#: admin/class-rebel-slider-options.php:281
+#: admin/class-rebel-slider-options.php:304
+msgid "Slides per step"
+msgstr ""
+
+#: admin/class-rebel-slider-options.php:282
+#: admin/class-rebel-slider-options.php:305
+msgid "Rows"
+msgstr ""
+
+#: admin/class-rebel-slider-options.php:283
+#: admin/class-rebel-slider-options.php:306
+msgid "Horizontal gap"
+msgstr ""
+
+#: admin/class-rebel-slider-options.php:284
+#: admin/class-rebel-slider-options.php:307
+msgid "Vertical gap"
+msgstr ""
+
+#: admin/class-rebel-slider-options.php:288
+msgid "Thumbnails"
+msgstr ""
+
+#: admin/class-rebel-slider-options.php:292
+msgid "Show thumbnails"
+msgstr ""
+
+#: admin/class-rebel-slider-options.php:295
+msgid "No thumbnails"
+msgstr ""
+
+#: admin/class-rebel-slider-options.php:296
+#: admin/class-rebel-slider-options.php:631
+msgid "Bottom"
+msgstr ""
+
+#: admin/class-rebel-slider-options.php:297
+msgid "Left side"
+msgstr ""
+
+#: admin/class-rebel-slider-options.php:340
+msgid "Title"
+msgstr ""
+
+#: admin/class-rebel-slider-options.php:341
+msgid "Title, large word"
+msgstr ""
+
+#: admin/class-rebel-slider-options.php:342
+msgid "Title, second line"
+msgstr ""
+
+#: admin/class-rebel-slider-options.php:343
+msgid "Description"
+msgstr ""
+
+#: admin/class-rebel-slider-options.php:344
+msgid "Button text"
+msgstr ""
+
+#: admin/class-rebel-slider-options.php:345
+msgid "Button link"
+msgstr ""
+
+#: admin/class-rebel-slider-options.php:346
+msgid "Button color"
+msgstr ""
+
+#: admin/class-rebel-slider-options.php:347
+msgid "Title box color"
+msgstr ""
+
+#: admin/class-rebel-slider-options.php:348
+msgid "Line color"
+msgstr ""
+
+#: admin/class-rebel-slider-options.php:367
+msgid "Theme default"
+msgstr ""
+
+#: admin/class-rebel-slider-options.php:418
+msgid "No arrows"
+msgstr ""
+
+#: admin/class-rebel-slider-options.php:419
+msgid "Simple"
+msgstr ""
+
+#: admin/class-rebel-slider-options.php:420
+msgid "In a circle"
+msgstr ""
+
+#: admin/class-rebel-slider-options.php:483
+#: admin/class-rebel-slider-options.php:692
+#: admin/plugin-welcome/welcome-logic.php:120
+msgid "Slides"
+msgstr ""
+
+#: admin/class-rebel-slider-options.php:514
+msgid "Dots and thumbnails are both at the bottom, so the thumbnails cover the dots. Switch one of them off or move it to the side."
+msgstr ""
+
+#: admin/class-rebel-slider-options.php:517
+msgid "More options"
+msgstr ""
+
+#: admin/class-rebel-slider-options.php:529
+#: admin/plugin-welcome/welcome-logic.php:74
+msgid "Add images"
+msgstr ""
+
+#: admin/class-rebel-slider-options.php:529
+msgid "Every image becomes a slide. You can choose several at once."
+msgstr ""
+
+#: admin/class-rebel-slider-options.php:530
+msgid "Click a slide to edit it. Drag slides to change their order."
+msgstr ""
+
+#: admin/class-rebel-slider-options.php:563
+msgid "Move slide forward"
+msgstr ""
+
+#: admin/class-rebel-slider-options.php:564
+msgid "Move slide back"
+msgstr ""
+
+#: admin/class-rebel-slider-options.php:565
+msgid "Duplicate"
+msgstr ""
+
+#: admin/class-rebel-slider-options.php:566
+msgid "Remove"
+msgstr ""
+
+#: admin/class-rebel-slider-options.php:573
+#: admin/class-rebel-slider-options.php:688
+msgid "Image"
+msgstr ""
+
+#: admin/class-rebel-slider-options.php:575
+msgid "Use an image address"
+msgstr ""
+
+#: admin/class-rebel-slider-options.php:575
+msgid "Image address (URL)"
+msgstr ""
+
+#. translators: %d: text design number
+#: admin/class-rebel-slider-options.php:583
+#, php-format
+msgid "Design %d"
+msgstr ""
+
+#: admin/class-rebel-slider-options.php:585
+msgid "Text"
+msgstr ""
+
+#: admin/class-rebel-slider-options.php:587
+msgid "Classic designs"
+msgstr ""
+
+#: admin/class-rebel-slider-options.php:608
+msgid "Transition"
+msgstr ""
+
+#: admin/class-rebel-slider-options.php:608
+msgid "Use for all slides"
+msgstr ""
+
+#: admin/class-rebel-slider-options.php:610
+msgid "Swipe"
+msgstr ""
+
+#: admin/class-rebel-slider-options.php:613
+msgid "Transition demo"
+msgstr ""
+
+#: admin/class-rebel-slider-options.php:614
+msgid "Classic and custom transitions"
+msgstr ""
+
+#: admin/class-rebel-slider-options.php:615
+msgid "Classic transition"
+msgstr ""
+
+#: admin/class-rebel-slider-options.php:616
+msgid "Choose…"
+msgstr ""
+
+#: admin/class-rebel-slider-options.php:620
+msgid "Jssor transition code"
+msgstr ""
+
+#: admin/class-rebel-slider-options.php:628
+msgid "No text"
+msgstr ""
+
+#: admin/class-rebel-slider-options.php:629
+msgid "Left"
+msgstr ""
+
+#: admin/class-rebel-slider-options.php:630
+msgid "Center"
+msgstr ""
+
+#: admin/class-rebel-slider-options.php:632
+msgid "Card"
+msgstr ""
+
+#: admin/class-rebel-slider-options.php:657
+msgid "Slider preview"
+msgstr ""
+
+#: admin/class-rebel-slider-options.php:659
+msgid "Preview size"
+msgstr ""
+
+#: admin/class-rebel-slider-options.php:659
+msgid "Computer"
+msgstr ""
+
+#: admin/class-rebel-slider-options.php:659
+msgid "Phone"
+msgstr ""
+
+#: admin/class-rebel-slider-options.php:672
+msgid "Publish the slider first. Until then it is not shown on your site."
+msgstr ""
+
+#: admin/class-rebel-slider-options.php:674
+msgid "Paste this into a page or post"
+msgstr ""
+
+#: admin/class-rebel-slider-options.php:675
+msgid "For theme files (PHP)"
+msgstr ""
+
+#: admin/class-rebel-slider-options.php:676
+msgid "PHP code"
+msgstr ""
+
+#: admin/class-rebel-slider-options.php:693
+#: admin/plugin-welcome/welcome-logic.php:121
+#: admin/plugin-welcome/welcome-logic.php:186
+msgid "Shortcode"
+msgstr ""
+
+#: admin/class-rebel-slider-options.php:715
+msgid "Your review tells us what to build next. Even a single word is worth gold for us."
+msgstr ""
+
+#: admin/class-rebel-slider-options.php:716
+#: admin/plugin-welcome/welcome-logic.php:202
+msgid "Write your feedback"
+msgstr ""
+
+#: admin/class-rebel-slider-options.php:779
+msgid "Your title here"
+msgstr ""
+
+#: admin/class-rebel-slider-options.php:780
+msgid "Text in the center"
+msgstr ""
+
+#: admin/class-rebel-slider-options.php:781
+msgid "Or on a card"
+msgstr ""
+
+#: admin/plugin-welcome/welcome-logic.php:35
+#: admin/plugin-welcome/welcome-logic.php:36
+msgid "Getting Started"
+msgstr ""
+
+#: admin/plugin-welcome/welcome-logic.php:74
+msgid "Create a slider, give it a name and click \"Add images\". Every image becomes a slide; drag slides to change their order."
+msgstr ""
+
+#: admin/plugin-welcome/welcome-logic.php:75
+msgid "Choose the look"
+msgstr ""
+
+#: admin/plugin-welcome/welcome-logic.php:75
+msgid "Click a slide to choose its text design and transition. The preview shows the result right away."
+msgstr ""
+
+#: admin/plugin-welcome/welcome-logic.php:76
+msgid "Publish it"
+msgstr ""
+
+#: admin/plugin-welcome/welcome-logic.php:76
+msgid "Publish the slider, copy the shortcode from \"Show this slider\" and paste it into any page or post."
+msgstr ""
+
+#: admin/plugin-welcome/welcome-logic.php:80
+msgid "Getting Started with Rebel Slider"
+msgstr ""
+
+#. translators: %s: plugin version
+#: admin/plugin-welcome/welcome-logic.php:88
+#, php-format
+msgid "Version %s"
+msgstr ""
+
+#: admin/plugin-welcome/welcome-logic.php:91
+msgid "Add your images, pick a transition and paste a shortcode. No coding needed."
+msgstr ""
+
+#: admin/plugin-welcome/welcome-logic.php:93
+msgid "Create a slider"
+msgstr ""
+
+#: admin/plugin-welcome/welcome-logic.php:94
+msgid "View all sliders"
+msgstr ""
+
+#: admin/plugin-welcome/welcome-logic.php:97
+msgid "Example slider"
+msgstr ""
+
+#: admin/plugin-welcome/welcome-logic.php:101
+msgid "Three steps to your first slider"
+msgstr ""
+
+#: admin/plugin-welcome/welcome-logic.php:115
+msgid "Your sliders"
+msgstr ""
+
+#: admin/plugin-welcome/welcome-logic.php:119
+msgid "Slider"
+msgstr ""
+
+#: admin/plugin-welcome/welcome-logic.php:128
+msgid "(no title)"
+msgstr ""
+
+#: admin/plugin-welcome/welcome-logic.php:153
+msgid "Transitions"
+msgstr ""
+
+#. translators: %s: number of classic effects
+#: admin/plugin-welcome/welcome-logic.php:162
+#, php-format
+msgid "Another %s effects are in the same list under \"Classic\"."
+msgstr ""
+
+#: admin/plugin-welcome/welcome-logic.php:167
+msgid "Text designs"
+msgstr ""
+
+#: admin/plugin-welcome/welcome-logic.php:188
+msgid "Replace 123 with the ID of your slider. The finished shortcode is in the slider editor. Only published sliders are shown to visitors."
+msgstr ""
+
+#: admin/plugin-welcome/welcome-logic.php:191
+msgid "Tips"
+msgstr ""
+
+#: admin/plugin-welcome/welcome-logic.php:193
+msgid "Use images of the same size, so that nothing is cropped or stretched."
+msgstr ""
+
+#: admin/plugin-welcome/welcome-logic.php:194
+msgid "\"Use for all slides\" copies one transition to every slide."
+msgstr ""
+
+#: admin/plugin-welcome/welcome-logic.php:195
+msgid "If text is hard to read, make the text box color darker in the Text style tab."
+msgstr ""
+
+#: admin/plugin-welcome/welcome-logic.php:201
+msgid "Questions or ideas?"
+msgstr ""

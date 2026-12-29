@@ -3,12 +3,16 @@
 /**
  * The admin-specific functionality of the plugin.
  *
- * @link       http://example.com
+ * @link       https://freelancermartin.com
  * @since      1.0.0
  *
- * @package    Plugin_Name
- * @subpackage Plugin_Name/admin
+ * @package    Rebel_Slider
+ * @subpackage Rebel_Slider/admin
  */
+
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
 
 /**
  * The admin-specific functionality of the plugin.
@@ -16,9 +20,9 @@
  * Defines the plugin name, version, and two examples hooks for how to
  * enqueue the admin-specific stylesheet and JavaScript.
  *
- * @package    Plugin_Name
- * @subpackage Plugin_Name/admin
- * @author     Your Name <email@example.com>
+ * @package    Rebel_Slider
+ * @subpackage Rebel_Slider/admin
+ * @author     Freelancer Martin <developerforwebsites@gmail.com>
  */
 class Rebel_Slider_Admin {
 

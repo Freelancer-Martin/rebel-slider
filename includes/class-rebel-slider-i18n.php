@@ -5,12 +5,16 @@
  * Loads and defines the internationalization files for this plugin
  * so that it is ready for translation.
  *
- * @link       http://rebel-slider.developerforwebsites.com
+ * @link       https://freelancermartin.com
  * @since      1.0.0
  *
  * @package    Rebel_Slider
  * @subpackage Plugin_Name/public
  */
+
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
 
 /**
  * Define the internationalization functionality.

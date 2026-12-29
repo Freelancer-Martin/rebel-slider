@@ -2,12 +2,16 @@
 /**
  * Register all actions and filters for the plugin
  *
- * @link       http://rebel-slider.developerforwebsites.com
+ * @link       https://freelancermartin.com
  * @since      1.0.0
  *
  * @package    Rebel_Slider
  * @subpackage Plugin_Name/public
  */
+
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
 
 /**
  * Register all actions and filters for the plugin.

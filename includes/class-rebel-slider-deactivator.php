@@ -2,12 +2,16 @@
 /**
  * Fired during plugin deactivation
  *
- * @link       http://rebel-slider.developerforwebsites.com
+ * @link       https://freelancermartin.com
  * @since      1.0.0
  *
  * @package    Rebel_Slider
  * @subpackage Plugin_Name/public
  */
+
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
 
 /**
  * Fired during plugin deactivation.

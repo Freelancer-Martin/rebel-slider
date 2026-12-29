@@ -7,19 +7,19 @@
  * registers the activation and deactivation functions, and defines a function
  * that starts the plugin.
  *
- * @link              http://rebel-slider.developerforwebsites.com
+ * @link              https://freelancermartin.com
  * @since             1.0.0
  * @package           Rebel_slider
  *
  * @wordpress-plugin
  * Plugin Name:       Rebel Slider
- * Plugin URI:        http://rebel-slider.developerforwebsites.com
+ * Plugin URI:        https://wordpress.org/plugins/rebel-slider/
  * Description:       Responsive image sliders with text, buttons and transitions. Add images, choose a look, paste a shortcode.
- * Version:           1.4.0
+ * Version:           1.5.0
  * Requires at least: 5.3
  * Requires PHP:      7.4
  * Author:            Freelancer Martin
- * Author URI:       http://developerforwebsites.com
+ * Author URI:        https://freelancermartin.com
  * License:           GPL-2.0+
  * License URI:       http://www.gnu.org/licenses/gpl-2.0.txt
  * Text Domain:       rebel-slider
@@ -36,7 +36,7 @@ if ( ! defined( 'WPINC' ) ) {
  * Start at version 1.0.0 and use SemVer - https://semver.org
  * Rename this for your plugin and update it as you release new versions.
  */
-define( 'REBEL_SLIDER_VERSION', '1.4.0' );
+define( 'REBEL_SLIDER_VERSION', '1.5.0' );
 define( 'REBEL_SLIDER_FILE', __FILE__ );
 
 /**

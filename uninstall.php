@@ -7,7 +7,7 @@
  * of control:
  *
  *
- * @link       rebel-slider.developerforwebsites.com
+ * @link       https://freelancermartin.com
  * @since      1.0.0
  *
  * @package    Rebel Slider

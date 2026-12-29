@@ -546,9 +546,13 @@ class Rebel_Slider_Options {
 			return 'rs-' . $index . '-' . $key;
 		};
 		// Fields not used by the text design are not saved; offer their default again.
+		// A missing color of the current design was left empty and has to stay so.
 		$value  = function ( $key ) use ( $slide, $fields ) {
 			if ( isset( $slide[ $key ] ) ) {
 				return $slide[ $key ];
+			}
+			if ( 'color' === $fields[ $key ]['type'] && isset( $slide['slide_text_effect'] ) && in_array( $slide['slide_text_effect'], $fields[ $key ]['effects'], true ) ) {
+				return '';
 			}
 			return empty( $fields[ $key ]['effects'] ) ? '' : $fields[ $key ]['default'];
 		};
@@ -709,7 +713,7 @@ class Rebel_Slider_Options {
 	public static function render_feedback_box() {
 		?>
 		<p><?php esc_html_e( 'Your review tells us what to build next. Even a single word is worth gold for us.', 'rebel-slider' ); ?></p>
-		<p><a class="button" href="http://www.developerforwebsites.com/contact"><?php esc_html_e( 'Write your feedback', 'rebel-slider' ); ?></a></p>
+		<p><a class="button" href="https://freelancermartin.com/contact-me/"><?php esc_html_e( 'Write your feedback', 'rebel-slider' ); ?></a></p>
 		<?php
 	}
 

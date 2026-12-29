@@ -682,7 +682,23 @@
 .rs-fx-split i + i { background: linear-gradient(#7dd3fc, #41ace9) no-repeat, linear-gradient(#41ace9, #0284c7) no-repeat; background-size: 100% 50%; animation-name: rs-split; }
 .rs-fx-blinds i + i { animation-name: rs-blinds; animation-timing-function: step-end; }
 .rs-fx-diagonal i + i { animation-name: rs-diagonal; }
-.rs-fx-spiral i + i { animation-name: rs-grow; }
+.rs-fx-spiral i + i { animation-name: rs-grow; animation-timing-function: steps(4); }
+.rs-fx-slide-right i { animation-name: rs-to-right; }
+.rs-fx-slide-right i + i { animation-name: rs-from-left; }
+.rs-fx-cover-up i { animation-name: rs-drift-up; }
+.rs-fx-cover-up i + i { animation-name: rs-from-bottom; }
+.rs-fx-reveal-up i { z-index: 1; animation-name: rs-to-top; }
+.rs-fx-twist i { z-index: 1; animation-name: rs-twist; }
+.rs-fx-reveal-up i + i,
+.rs-fx-twist i + i { z-index: 0; animation-name: none; }
+.rs-fx-wipe-left i + i { animation-name: rs-wipe-left; }
+.rs-fx-wipe-up i + i { animation-name: rs-wipe-up; }
+.rs-fx-open-wide i + i { animation-name: rs-open-wide; }
+.rs-fx-window i + i { animation-name: rs-grow; }
+.rs-fx-shutters i + i { animation-name: rs-shutters; animation-timing-function: step-end; }
+.rs-fx-columns i + i { background: linear-gradient(#7dd3fc, #0284c7) no-repeat, linear-gradient(#7dd3fc, #0284c7) no-repeat; background-size: 50% 100%; animation-name: rs-columns; }
+.rs-fx-falling i + i { animation-name: rs-falling; }
+.rs-fx-pop i + i { animation-name: rs-pop; animation-timing-function: step-end; }
 
 @keyframes rs-fade { 0%, 20% { opacity: 0; } 70%, 100% { opacity: 1; } }
 @keyframes rs-to-left { 0%, 20% { transform: none; } 70%, 100% { transform: translateX(-100%); } }
@@ -700,6 +716,29 @@
 	20% { opacity: 1; mask: repeating-linear-gradient(90deg, #000 0 3px, transparent 0 14px); }
 	35% { opacity: 1; mask: repeating-linear-gradient(90deg, #000 0 7px, transparent 0 14px); }
 	55% { opacity: 1; mask: repeating-linear-gradient(90deg, #000 0 11px, transparent 0 14px); }
+	70%, 100% { opacity: 1; mask: none; }
+}
+@keyframes rs-to-right { 0%, 20% { transform: none; } 70%, 100% { transform: translateX(100%); } }
+@keyframes rs-from-left { 0%, 20% { transform: translateX(-100%); } 70%, 100% { transform: none; } }
+@keyframes rs-drift-up { 0%, 20% { transform: none; } 70%, 100% { transform: translateY(-30%); } }
+@keyframes rs-twist { 0%, 20% { transform: none; opacity: 1; } 70%, 100% { transform: scale(2) rotate(18deg); opacity: 0; } }
+@keyframes rs-wipe-left { 0%, 20% { clip-path: inset(0 0 0 100%); } 70%, 100% { clip-path: inset(0); } }
+@keyframes rs-wipe-up { 0%, 20% { clip-path: inset(100% 0 0 0); } 70%, 100% { clip-path: inset(0); } }
+@keyframes rs-open-wide { 0%, 20% { clip-path: inset(50% 0); } 70%, 100% { clip-path: inset(0); } }
+@keyframes rs-columns { 0%, 20% { background-position: 0 -42px, 100% 42px; } 70%, 100% { background-position: 0 0, 100% 0; } }
+@keyframes rs-falling { 0%, 20% { clip-path: polygon(0 0, 100% 0, 100% 0, 0 0); } 45% { clip-path: polygon(0 0, 100% 0, 100% 10%, 0 90%); } 70%, 100% { clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%); } }
+@keyframes rs-shutters {
+	0% { opacity: 0; }
+	20% { opacity: 1; mask: repeating-linear-gradient(#000 0 2px, transparent 0 10.5px); }
+	35% { opacity: 1; mask: repeating-linear-gradient(#000 0 5px, transparent 0 10.5px); }
+	55% { opacity: 1; mask: repeating-linear-gradient(#000 0 8px, transparent 0 10.5px); }
+	70%, 100% { opacity: 1; mask: none; }
+}
+@keyframes rs-pop {
+	0% { opacity: 0; }
+	20% { opacity: 1; mask: radial-gradient(#000 2px, transparent 2.5px) 0 0 / 14px 14px; }
+	35% { opacity: 1; mask: radial-gradient(#000 5px, transparent 5.5px) 0 0 / 14px 14px; }
+	55% { opacity: 1; mask: radial-gradient(#000 8px, transparent 8.5px) 0 0 / 14px 14px; }
 	70%, 100% { opacity: 1; mask: none; }
 }
 @keyframes rs-drift { 0%, 20% { transform: none; } 70%, 100% { transform: translateX(-30%); } }

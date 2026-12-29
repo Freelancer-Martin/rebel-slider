@@ -69,7 +69,7 @@ class Rebel_Slider_Settings {
 			'Thumbnail_Chance_To_Shows' => array( 'type' => 'choice', 'default' => 2, 'choices' => $bool_nav ),
 			'Thumbnail_Action_Mode'     => array( 'type' => 'choice', 'default' => 2, 'choices' => array( 1, 2 ) ),
 			'Thumbnail_Steps'           => array( 'type' => 'int', 'default' => 1 ),
-			'Thumbnail_Rows'            => array( 'type' => 'int', 'default' => 2 ),
+			'Thumbnail_Rows'            => array( 'type' => 'int', 'default' => 2, 'new' => 1 ),
 			'Thumbnail_SpacingX'        => array( 'type' => 'int', 'default' => 10 ),
 			'Thumbnail_SpacingY'        => array( 'type' => 'int', 'default' => 10 ),
 			'Thumbnail_Orientation'     => array( 'type' => 'choice', 'default' => '', 'choices' => array( 1, 2 ), 'optional' => true ),
@@ -160,7 +160,8 @@ class Rebel_Slider_Settings {
 	 */
 	private static function sanitize_effect( $raw ) {
 		$raw = trim( $raw, " \t\r\n," );
-		if ( ! preg_match( '/^\{[\w$.:,{}\[\]\s-]*\}$/', $raw ) ) {
+		// Two words in a row would allow operators such as "new" and "delete".
+		if ( ! preg_match( '/^\{[\w$.:,{}\[\]\s-]*\}$/', $raw ) || preg_match( '/[\w$]\s+[\w$]/', $raw ) ) {
 			return '';
 		}
 

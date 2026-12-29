@@ -199,7 +199,7 @@ function rebel_slider_welcome_page_content() {
 
 		<p class="rsw-footer">
 			<?php esc_html_e( 'Questions or ideas?', 'rebel-slider' ); ?>
-			<a href="http://www.developerforwebsites.com/contact" target="_blank" rel="noopener noreferrer"><?php esc_html_e( 'Write your feedback', 'rebel-slider' ); ?></a>
+			<a href="https://freelancermartin.com/contact-me/" target="_blank" rel="noopener noreferrer"><?php esc_html_e( 'Write your feedback', 'rebel-slider' ); ?></a>
 		</p>
 	</div>
 	<?php

@@ -5,12 +5,16 @@
  * A class definition that includes attributes and functions used across both the
  * public-facing side of the site and the admin area.
  *
- * @link       http://rebel-slider.developerforwebsites.com
+ * @link       https://freelancermartin.com
  * @since      1.0.0
  *
  * @package    Rebel_Slider
  * @subpackage Plugin_Name/public
  */
+
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
 
 /**
  * The core plugin class.
