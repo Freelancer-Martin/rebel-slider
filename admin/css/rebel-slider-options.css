@@ -6,43 +6,38 @@
 
 /* Tabs */
 
-.rs-options-wrap {
-	display: flex;
-	margin: 6px 0;
-	border: 1px solid #dcdcde;
-	border-radius: 4px;
-	background: #fff;
+#rebel-slider-options .inside {
+	margin: 0;
+	padding: 0;
 }
 
 .rs-options-nav {
-	flex: 0 0 150px;
-	padding: 8px 0;
-	background: #f6f7f7;
-	border-right: 1px solid #dcdcde;
+	display: flex;
+	flex-wrap: wrap;
+	padding: 0 12px;
+	border-bottom: 1px solid #dcdcde;
 }
 
 .rs-options-nav-item {
 	display: flex;
 	align-items: center;
-	gap: 8px;
-	width: 100%;
-	padding: 10px 12px;
+	gap: 6px;
+	margin-bottom: -1px;
+	padding: 14px 14px 12px;
 	background: none;
 	border: 0;
-	border-left: 3px solid transparent;
+	border-bottom: 3px solid transparent;
 	color: #3c434a;
-	font-size: 13px;
-	text-align: left;
+	font-size: 14px;
 	cursor: pointer;
 }
 
 .rs-options-nav-item:hover {
-	background: #eef1f3;
+	color: #2271b1;
 }
 
 .rs-options-nav-item.active {
-	background: #fff;
-	border-left-color: #2271b1;
+	border-bottom-color: #2271b1;
 	color: #2271b1;
 	font-weight: 600;
 }
@@ -53,19 +48,19 @@
 	font-size: 18px;
 }
 
-.rs-options-content {
-	flex: 1 1 auto;
-	min-width: 0;
-	min-height: 260px;
-	padding: 16px 20px 20px;
-}
-
 .rs-options-panel {
 	display: none;
+	padding: 20px;
 }
 
 .rs-options-panel.active {
 	display: block;
+}
+
+.rs-section + .rs-section {
+	margin-top: 28px;
+	padding-top: 24px;
+	border-top: 1px solid #f0f0f1;
 }
 
 #poststuff .rs-options-section-title {
@@ -151,6 +146,142 @@
 	margin-top: 10px;
 }
 
+/* Switches, segments and ranges */
+
+.rs-switch {
+	display: inline-flex;
+	align-items: center;
+	gap: 10px;
+	font-weight: 600;
+}
+
+.rs-options-wrap .rs-switch input[type="checkbox"] {
+	position: relative;
+	flex: none;
+	width: 36px;
+	height: 20px;
+	margin: 0;
+	border: 0;
+	border-radius: 10px;
+	background: #8c8f94;
+	box-shadow: none;
+	transition: background 0.15s;
+	cursor: pointer;
+}
+
+.rs-options-wrap .rs-switch input[type="checkbox"]::before {
+	content: "";
+	position: absolute;
+	top: 3px;
+	left: 3px;
+	float: none;
+	width: 14px;
+	height: 14px;
+	margin: 0;
+	border-radius: 50%;
+	background: #fff;
+	transition: transform 0.15s;
+}
+
+.rs-options-wrap .rs-switch input[type="checkbox"]:checked {
+	background: #2271b1;
+}
+
+.rs-options-wrap .rs-switch input[type="checkbox"]:checked::before {
+	transform: translateX(16px);
+}
+
+.rs-options-wrap .rs-switch input[type="checkbox"]:focus-visible {
+	outline: 2px solid #2271b1;
+	outline-offset: 2px;
+}
+
+.rs-switch-body {
+	margin: 10px 0 0 46px;
+}
+
+.rs-switch-body > select {
+	min-width: 260px;
+	max-width: 100%;
+}
+
+.rs-segments {
+	display: inline-flex;
+	flex-wrap: wrap;
+	border: 1px solid #8c8f94;
+	border-radius: 4px;
+	overflow: hidden;
+}
+
+.rs-segments label,
+.rs-segments button {
+	position: relative;
+	margin: 0;
+	padding: 0;
+	border: 0;
+	border-left: 1px solid #c3c4c7;
+	background: #fff;
+	color: #3c434a;
+	cursor: pointer;
+}
+
+.rs-segments > :first-child,
+.rs-segments label[style*="none"] + label {
+	border-left: 0;
+}
+
+.rs-options-wrap .rs-segments input {
+	position: absolute;
+	opacity: 0;
+}
+
+.rs-segments label span {
+	display: block;
+	padding: 7px 12px;
+}
+
+.rs-segments button {
+	padding: 4px 10px;
+	font-size: 12px;
+}
+
+.rs-segments input:checked + span,
+.rs-segments button[aria-pressed="true"] {
+	background: #2271b1;
+	color: #fff;
+}
+
+.rs-segments input:focus-visible + span,
+.rs-segments button:focus-visible {
+	outline: 2px solid #1d2327;
+	outline-offset: -3px;
+}
+
+.rs-range {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+}
+
+.rs-range input {
+	flex: 1 1 auto;
+	min-width: 0;
+	max-width: 260px;
+	accent-color: #2271b1;
+}
+
+.rs-range output {
+	min-width: 50px;
+	font-weight: 600;
+}
+
+.rs-note {
+	margin: 14px 0 0;
+	padding: 8px 12px;
+	border-left: 4px solid #dba617;
+	background: #fcf9e8;
+}
+
 /* Cards */
 
 .rs-cards {
@@ -222,110 +353,176 @@
 	text-align: center;
 }
 
-/* Slides */
+/* Slide strip */
 
-.rs-slides-toolbar {
+#rs-strip {
 	display: flex;
 	flex-wrap: wrap;
-	align-items: center;
-	gap: 8px 14px;
-	margin-bottom: 14px;
+	gap: 10px;
 }
 
-.rs-no-slides {
-	margin: 0;
-	padding: 36px 16px;
-	border: 2px dashed #c3c4c7;
-	border-radius: 4px;
-	color: #646970;
+.rs-tile {
+	position: relative;
+	box-sizing: border-box;
+	width: 132px;
+	height: 66px;
+	border: 2px solid #dcdcde;
+	border-radius: 6px;
+	background: #f0f0f1;
+	overflow: hidden;
+	cursor: pointer;
+}
+
+.rs-tile:hover {
+	border-color: #8c8f94;
+}
+
+.rs-tile.active {
+	border-color: #2271b1;
+	box-shadow: 0 0 0 2px #2271b1;
+}
+
+.rs-tile:focus-visible {
+	outline: 2px solid #1d2327;
+	outline-offset: 3px;
+}
+
+.rs-tile img {
+	display: block;
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+	pointer-events: none;
+}
+
+.rs-tile img:not([src]) {
+	visibility: hidden;
+}
+
+.rs-tile span {
+	position: absolute;
+	top: 4px;
+	left: 4px;
+	min-width: 20px;
+	border-radius: 10px;
+	background: rgba(0, 0, 0, 0.65);
+	color: #fff;
+	font-size: 11px;
+	line-height: 20px;
 	text-align: center;
 }
 
-.rs-slide {
-	margin-bottom: 8px;
-	border: 1px solid #dcdcde;
-	border-radius: 4px;
-	background: #fff;
-}
-
-.rs-slide-placeholder {
-	margin-bottom: 8px;
-	border: 2px dashed #8c8f94;
-	border-radius: 4px;
-	box-sizing: border-box;
-}
-
-.rs-slide > summary {
-	display: flex;
-	align-items: center;
-	gap: 10px;
-	padding: 8px 12px;
-	border-radius: 4px;
-	background: #f6f7f7;
-	font-weight: 600;
-	list-style: none;
-	cursor: pointer;
-}
-
-.rs-slide > summary::-webkit-details-marker {
-	display: none;
-}
-
-.rs-slide > summary > .dashicons {
-	color: #8c8f94;
-}
-
-.rs-slide > summary > .dashicons-menu {
-	cursor: move;
-}
-
-.rs-slide[open] > summary .rs-chevron {
-	transform: rotate(180deg);
-}
-
-.rs-slide-thumb {
-	display: none;
-	width: 72px;
-	height: 40px;
-	border-radius: 2px;
-	object-fit: cover;
-}
-
-.has-image .rs-slide-thumb {
-	display: block;
-}
-
-.rs-slide-title {
-	flex: 1 1 auto;
-	min-width: 0;
-	overflow: hidden;
-	text-overflow: ellipsis;
-	white-space: nowrap;
-}
-
-.rs-remove-slide {
-	padding: 4px;
+.rs-tile-placeholder {
+	border: 2px dashed #2271b1;
 	background: none;
-	border: 0;
-	color: #787c82;
+}
+
+#rs-add-slides {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	gap: 2px;
+	width: 100%;
+	padding: 48px 20px;
+	border: 2px dashed #2271b1;
+	border-radius: 6px;
+	background: #f6fafd;
+	color: #2271b1;
+	font-size: 16px;
+	font-weight: 600;
 	cursor: pointer;
 }
 
-.rs-remove-slide:hover,
-.rs-remove-slide:focus {
+#rs-add-slides:hover,
+#rs-add-slides:focus {
+	background: #e7f1f9;
+}
+
+#rs-add-slides small {
+	margin-top: 4px;
+	color: #50575e;
+	font-size: 13px;
+	font-weight: 400;
+}
+
+.has-slides #rs-add-slides {
+	width: 132px;
+	height: 66px;
+	padding: 0;
+	font-size: 12px;
+}
+
+.has-slides #rs-add-slides small,
+.rs-options-wrap:not(.has-slides) .rs-strip-hint {
+	display: none;
+}
+
+/* Slide editor */
+
+.rs-slide[hidden] {
+	display: none;
+}
+
+.rs-slide {
+	margin-top: 18px;
+	border-top: 1px solid #dcdcde;
+}
+
+.rs-slide-head {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 6px;
+	padding: 14px 0;
+}
+
+#poststuff .rs-slide-title {
+	flex: 1 1 auto;
+	margin: 0;
+	font-size: 16px;
+}
+
+.rs-slide-head .button {
+	display: inline-flex;
+	align-items: center;
+}
+
+.wp-core-ui .rs-slide-head .button .dashicons {
+	width: 16px;
+	height: 16px;
+	margin-right: 4px;
+	font-size: 16px;
+	line-height: 1;
+}
+
+.wp-core-ui .rs-slide-head .button[aria-label] .dashicons {
+	margin-right: 0;
+}
+
+.rs-slide-head .rs-remove-slide {
+	border-color: #b32d2e;
 	color: #b32d2e;
 }
 
 .rs-slide-body {
-	padding: 16px;
+	display: grid;
+	grid-template-columns: 240px minmax(0, 1fr);
+	gap: 28px;
 }
 
-.rs-slide-main {
-	display: grid;
-	grid-template-columns: 220px minmax(0, 1fr) 220px;
-	align-items: start;
-	gap: 20px;
-	margin-bottom: 18px;
+.rs-slide-effect {
+	grid-column: 1 / -1;
+	padding-top: 20px;
+	border-top: 1px solid #f0f0f1;
+}
+
+.rs-slide-body h4 {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	margin: 0 0 10px;
+	font-size: 14px;
 }
 
 .rs-image-button {
@@ -365,18 +562,6 @@
 	color: #fff;
 }
 
-.rs-effect-demo {
-	width: 100%;
-	aspect-ratio: 1300 / 600;
-	border: 0;
-	border-radius: 4px;
-	background: #f0f0f1;
-}
-
-.rs-effect-all {
-	margin-top: 6px;
-}
-
 .rs-cards + .rs-advanced > .rs-cards,
 .rs-advanced > summary + .rs-cards {
 	margin-top: 10px;
@@ -390,27 +575,164 @@
 	stroke: none;
 }
 
-/* Preview */
+/* Transitions */
 
-#rs-preview-frame {
+.rs-effect-main {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr) 240px;
+	align-items: start;
+	gap: 20px;
+}
+
+.rs-effects {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(92px, 1fr));
+	gap: 10px;
+}
+
+.rs-effect {
+	padding: 0 0 5px;
+	border: 2px solid #dcdcde;
+	border-radius: 4px;
+	background: #fff;
+	color: #1d2327;
+	font-size: 12px;
+	overflow: hidden;
+	cursor: pointer;
+}
+
+.rs-effect:hover {
+	border-color: #8c8f94;
+}
+
+.rs-effect[aria-pressed="true"] {
+	border-color: #2271b1;
+	box-shadow: 0 0 0 1px #2271b1;
+}
+
+.rs-effect:focus-visible {
+	outline: 2px solid #1d2327;
+	outline-offset: 2px;
+}
+
+.rs-effect-demo {
 	display: block;
 	width: 100%;
-	max-width: 760px;
 	aspect-ratio: 1300 / 600;
-	margin: 6px auto 0;
 	border: 0;
+	border-radius: 4px;
 	background: #f0f0f1;
 }
 
-.rs-preview-empty,
-.rs-preview.is-empty #rs-preview-frame,
-.rs-preview.is-empty .description {
+/* Small moving picture of each transition: first <i> is the old slide, second the new one. */
+
+.rs-fx {
+	position: relative;
+	display: block;
+	height: 42px;
+	margin-bottom: 5px;
+	overflow: hidden;
+}
+
+.rs-fx i {
+	position: absolute;
+	inset: 0;
+	background: linear-gradient(135deg, #f6ad55, #b83280);
+}
+
+.rs-fx i + i {
+	background: linear-gradient(180deg, #7dd3fc, #0284c7);
+}
+
+/* At rest the picture is frozen halfway, so every transition looks different. */
+
+.rs-fx i {
+	animation: 2s ease-in-out -0.9s infinite both paused;
+}
+
+.rs-effect:hover .rs-fx i,
+.rs-effect:focus-visible .rs-fx i,
+.rs-effect[aria-pressed="true"] .rs-fx i {
+	animation-play-state: running;
+}
+
+.rs-fx-fade i + i { animation-name: rs-fade; }
+.rs-fx-slow-fade i + i { animation-name: rs-fade; animation-duration: 4s; animation-delay: -1.4s; }
+.rs-fx-slide i { animation-name: rs-to-left; }
+.rs-fx-slide i + i { animation-name: rs-from-right; }
+.rs-fx-slide-up i { animation-name: rs-to-top; }
+.rs-fx-slide-up i + i { animation-name: rs-from-bottom; }
+.rs-fx-cover i { animation-name: rs-drift; }
+.rs-fx-cover i + i { animation-name: rs-from-right; }
+.rs-fx-zoom-in i { z-index: 1; animation-name: rs-zoom-in; }
+.rs-fx-zoom-in i + i { z-index: 0; animation-name: none; }
+.rs-fx-zoom-out i + i { animation-name: rs-zoom-out; }
+.rs-fx-wipe i + i { animation-name: rs-wipe; }
+.rs-fx-wipe-down i + i { animation-name: rs-wipe-down; }
+.rs-fx-open-from-center i + i { animation-name: rs-open; }
+.rs-fx-strips i + i { animation-name: rs-wipe; animation-timing-function: steps(4); }
+.rs-fx-mosaic i + i { animation-name: rs-mosaic; animation-timing-function: step-end; }
+
+@keyframes rs-fade { 0%, 20% { opacity: 0; } 70%, 100% { opacity: 1; } }
+@keyframes rs-to-left { 0%, 20% { transform: none; } 70%, 100% { transform: translateX(-100%); } }
+@keyframes rs-from-right { 0%, 20% { transform: translateX(100%); } 70%, 100% { transform: none; } }
+@keyframes rs-to-top { 0%, 20% { transform: none; } 70%, 100% { transform: translateY(-100%); } }
+@keyframes rs-from-bottom { 0%, 20% { transform: translateY(100%); } 70%, 100% { transform: none; } }
+@keyframes rs-drift { 0%, 20% { transform: none; } 70%, 100% { transform: translateX(-30%); } }
+@keyframes rs-zoom-in { 0%, 20% { transform: none; opacity: 1; } 70%, 100% { transform: scale(1.8); opacity: 0; } }
+@keyframes rs-zoom-out { 0%, 20% { transform: scale(1.8); opacity: 0; } 70%, 100% { transform: none; opacity: 1; } }
+@keyframes rs-wipe { 0%, 20% { clip-path: inset(0 100% 0 0); } 70%, 100% { clip-path: inset(0); } }
+@keyframes rs-wipe-down { 0%, 20% { clip-path: inset(0 0 100% 0); } 70%, 100% { clip-path: inset(0); } }
+@keyframes rs-open { 0%, 20% { clip-path: inset(0 50%); } 70%, 100% { clip-path: inset(0); } }
+@keyframes rs-mosaic {
+	0% { opacity: 0; }
+	25% { opacity: 1; mask: conic-gradient(#000 25%, transparent 0) 0 0 / 28px 28px; }
+	40% { opacity: 1; mask: conic-gradient(#000 25%, transparent 0 50%, #000 0 75%, transparent 0) 0 0 / 28px 28px; }
+	55% { opacity: 1; mask: conic-gradient(#000 75%, transparent 0) 0 0 / 28px 28px; }
+	70%, 100% { opacity: 1; mask: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.rs-effect .rs-fx i {
+		animation-play-state: paused !important;
+	}
+}
+
+/* Preview: stays in view while editing, if the window is tall enough. */
+
+#rebel-slider-preview:has(.is-empty) {
 	display: none;
 }
 
-.rs-preview.is-empty .rs-preview-empty {
+#rs-preview-frame {
 	display: block;
-	color: #646970;
+	width: min(100%, 680px, 66vh);
+	max-width: 100%;
+	aspect-ratio: 1300 / 600;
+	margin: 0 auto;
+	border: 0;
+	border-radius: 4px;
+	background: #f0f0f1;
+}
+
+.rs-preview-bar {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	gap: 10px;
+	margin-top: 10px;
+}
+
+.rs-preview-status:empty {
+	display: none;
+}
+
+@media (min-width: 783px) and (min-height: 640px) {
+	#rebel-slider-preview {
+		position: sticky;
+		top: 32px;
+		z-index: 20;
+	}
 }
 
 /* Shortcode box */
@@ -426,24 +748,34 @@
 	font-size: 12px;
 }
 
-@media (max-width: 782px) {
-	.rs-options-wrap {
-		flex-direction: column;
+.rs-list-image {
+	display: block;
+	width: 96px;
+	height: 48px;
+	border-radius: 4px;
+	object-fit: cover;
+}
+
+.rs-list-code {
+	user-select: all;
+}
+
+.column-rs_image {
+	width: 110px;
+}
+
+.column-rs_slides {
+	width: 80px;
+}
+
+@media (max-width: 960px) {
+	.rs-slide-body,
+	.rs-effect-main {
+		grid-template-columns: minmax(0, 1fr);
 	}
 
-	.rs-options-nav {
-		display: flex;
-		flex: 0 0 auto;
-		flex-wrap: wrap;
-		border-right: 0;
-		border-bottom: 1px solid #dcdcde;
-	}
-
-	.rs-options-nav-item {
-		width: auto;
-	}
-
-	.rs-slide-main {
-		grid-template-columns: 1fr;
+	.rs-effect-side,
+	.rs-slide-image {
+		max-width: 300px;
 	}
 }

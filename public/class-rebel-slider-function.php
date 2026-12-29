@@ -296,6 +296,11 @@ class RebelSliderFunction {
 			'$CaptionSliderOptions: {$Class: $JssorCaptionSlideo$, $Transitions: captions, $Breaks: [[{d:2000,b:1000}]]}',
 		);
 
+		// Only set by the admin preview.
+		if ( ! empty( $this->settings['start_index'] ) ) {
+			$options[] = '$StartIndex: ' . (int) $this->settings['start_index'];
+		}
+
 		// 0 means the full slider size, which is what Jssor uses by default.
 		foreach ( array( 'Slide_Width' => '$SlideWidth', 'Slide_Height' => '$SlideHeight' ) as $key => $option ) {
 			if ( $this->settings[ $key ] > 0 ) {

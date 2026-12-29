@@ -72,7 +72,7 @@ function rebel_slider_welcome_page_content() {
 
 	$steps = array(
 		array( __( 'Add images', 'rebel-slider' ), __( 'Create a slider, give it a name and click "Add images". Every image becomes a slide; drag slides to change their order.', 'rebel-slider' ) ),
-		array( __( 'Choose the look', 'rebel-slider' ), __( 'Open a slide to pick its transition and text design. The demo next to the picker shows how it moves.', 'rebel-slider' ) ),
+		array( __( 'Choose the look', 'rebel-slider' ), __( 'Click a slide to choose its text design and transition. The preview shows the result right away.', 'rebel-slider' ) ),
 		array( __( 'Publish it', 'rebel-slider' ), __( 'Publish the slider, copy the shortcode from "Show this slider" and paste it into any page or post.', 'rebel-slider' ) ),
 	);
 	?>

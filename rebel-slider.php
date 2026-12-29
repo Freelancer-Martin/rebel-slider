@@ -14,8 +14,9 @@
  * @wordpress-plugin
  * Plugin Name:       Rebel Slider
  * Plugin URI:        http://rebel-slider.developerforwebsites.com
- * Description:       Rebel Slider gives you the power to create beautiful slideshows on your WordPress site, through the most simple and intuitive plugin interface of any WordPress slider. Show off your photographs and videos, latest work, or even the products in your online store. Rebel Slider is a simple way to build, organize and display beautiful content slides into any existing WordPress theme. Responsive Slider
- * Version:           1.2.0
+ * Description:       Responsive image sliders with text, buttons and transitions. Add images, choose a look, paste a shortcode.
+ * Version:           1.3.0
+ * Requires at least: 5.3
  * Requires PHP:      7.4
  * Author:            Freelancer Martin
  * Author URI:       http://developerforwebsites.com
@@ -35,7 +36,7 @@ if ( ! defined( 'WPINC' ) ) {
  * Start at version 1.0.0 and use SemVer - https://semver.org
  * Rename this for your plugin and update it as you release new versions.
  */
-define( 'REBEL_SLIDER_VERSION', '1.2.0' );
+define( 'REBEL_SLIDER_VERSION', '1.3.0' );
 define( 'REBEL_SLIDER_FILE', __FILE__ );
 
 /**

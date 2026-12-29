@@ -1,43 +1,77 @@
 === Rebel Slider ===
-Contributors: (this should be a list of wordpress.org userid's)
-Donate link: developerforwebsites.com
-Tags: comments, slider, slideshow, widget, wordpress slideshow, image slider, layer slider, responsive slider
-Requires at least: 3.0.1
-Tested up to: 4.9.2
-Stable tag: 1.2.0
+Donate link: http://developerforwebsites.com
+Tags: slider, slideshow, image slider, responsive slider, carousel
+Requires at least: 5.3
+Tested up to: 7.2
+Stable tag: 1.3.0
 Requires PHP: 7.4
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
-
-
+Responsive image sliders with text, buttons and transitions. Add images, choose a look, paste a shortcode.
 
 == Description ==
 
-Rebel Slider gives you the power to create beautiful slideshows on your WordPress site, through the most simple and intuitive plugin interface of any WordPress slider. Show off your photographs and videos, latest work, or even the products in your online store. Rebel Slider is a simple way to build, organize and display beautiful content slides into any existing WordPress theme.
-Responsive Slider
+Rebel Slider makes image sliders without any coding. Add your images, choose a text design and a transition for each slide, and paste the shortcode into a page or post. A live preview shows every change before you save.
 
-Rebel Slider was built to be an out-of-the box responsive WordPress Slider solution, perfectly designed to work on any screen size. It doesn’t stop at responsive, Master Slider is fine-tuned to act appropriately in many different viewing environments.
-Touch Swipe Navigation
+= Features =
 
-Sliding has never been so smooth! Rebel Slider supports touch swipe navigation on touchscreen devices including platforms such as iOS and Android devices.
+* Works on phones, tablets and computers, with touch swipe. Text gets larger on small screens.
+* 12 transitions, from a simple fade to a mosaic, plus 128 classic ones.
+* Text designs with a title, description and button: left, center, bottom, card and four classic designs.
+* Live preview of the slide you are editing, in computer and phone size.
+* Reorder slides by dragging, duplicate them, or use one transition for all slides.
+* Autoplay, looping, arrows, dots and thumbnails, each can be switched off.
+* Font, text size and colors for each slider.
+* Needs no other plugins.
 
-Our touch swipe navigation simulates same navigational feel as using a mouse. Rebel Slider incorporates the latest HTML5 and CSS3 techniques for fine tuned transitions to ensure they remain as smooth as possible.
+= Shortcode =
 
+`[rebel page_id="123"]`
 
-= See a how Rebel Slider works =
+Replace 123 with the ID of your slider. You can copy the finished shortcode from the list of sliders or from the slider editor. In a theme file use:
 
-https://www.youtube.com/watch?v=M8x7qGVbodc
+`<?php echo do_shortcode( '[rebel page_id="123"]' ); ?>`
 
+= Links =
 
-== Screenshots ==
-* [Example-1 ](http://rebel-slider.developerforwebsites.com/bullet-navigation/)
-* [Example-2 ](http://rebel-slider.developerforwebsites.com/text-effect-3/)
-* [Example-3 ](http://rebel-slider.developerforwebsites.com/text-effect-4/)
-* [Example-4 ](http://rebel-slider.developerforwebsites.com/text-effect-1/)
+* [Website and examples](http://rebel-slider.developerforwebsites.com/)
+* [Video](https://www.youtube.com/watch?v=M8x7qGVbodc) (shows an older version)
 
+== Installation ==
+
+1. Upload the `rebel-slider` folder to `/wp-content/plugins/`, or upload the ZIP file under Plugins > Add Plugin.
+2. Activate Rebel Slider in the Plugins menu.
+3. Go to Sliders > Add New Slider and click "Add images".
+4. Click a slide to edit its text and transition.
+5. Publish the slider and paste its shortcode into a page or post.
+
+== Frequently Asked Questions ==
+
+= Why is my slider not shown? =
+
+Check that the slider is published and has at least one image, and that the number in the shortcode is the ID of the slider.
+
+= Do my old sliders change when I update? =
+
+No. They keep their settings, transitions and text designs. New defaults are only used for new sliders.
+
+= How do I use one transition for the whole slider? =
+
+Choose it on one slide and click "Use for all slides".
+
+= The thumbnails cover the dots. What can I do? =
+
+Switch one of them off or move it to the side, in the "Arrows & dots" tab.
 
 == Changelog ==
+
+= 1.3.0 =
+* Simpler slider screen: slides in a row, one open at a time, transitions as moving cards, switches and sliders instead of lists and milliseconds.
+* The preview stays in view, shows the slide you are editing and has a phone size.
+* Slides can be duplicated, and leaving with unsaved changes asks first.
+* The list of sliders shows an image, the number of slides and the shortcode.
+* New sliders start without thumbnails. Saved sliders are unchanged.
 
 = 1.2.0 =
 * Twelve new slide transitions with a demo next to the picker. The old ones are listed under "Classic".
@@ -59,30 +93,4 @@ https://www.youtube.com/watch?v=M8x7qGVbodc
 * Removed CMB2, TGMPA and their add-ons; no other plugins are needed.
 
 = 1.0 =
-* First release of this plugin and version
-
-
-= Visit Example Site  =
-
-* [Rebel Slider Official Site  ](http://rebel-slider.developerforwebsites.com/)
-
-
-= Basic example =
-
-`[rebel page_id="123"]`
-
-= See how Spartan Gallery can integrate with your website  =
-== Installation ==
-
-If installing the plugin from wordpress.org:
-
-
-1 . Upload the entire plugin directory to the /wp-content/plugins/ directory.
-2 . Activate Rebel Slider through the 'Plugins' menu in WordPress.
-3 . Go to Create New Slider
-4 . Add Slide -> choose text layout -> insert Title and Description ->upload slide ->add new slide
-5 . Copy and Paste shortcode, where would you like see gallery
-6 . Profit.
-
-
-
+* First release.

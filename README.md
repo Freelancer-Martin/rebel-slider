@@ -1,0 +1,61 @@
+# Rebel Slider
+
+A WordPress plugin for responsive image sliders with text, buttons and transitions. Add images, choose a look, paste a shortcode.
+
+![A slider with a title, text and button](docs/slider.png)
+
+## Features
+
+- 12 transitions, from a simple fade to a mosaic, plus 128 classic ones
+- Text designs with a title, description and button
+- Live preview of the slide you are editing, in computer and phone size
+- Slides can be dragged into order and duplicated
+- Autoplay, looping, arrows, dots and thumbnails
+- Touch swipe, and larger text on small screens
+- No other plugins needed
+
+![The slider editor](docs/editor.png)
+
+## Requirements
+
+- WordPress 5.3 or newer (tested with 7.2)
+- PHP 7.4 or newer
+
+## Installation
+
+1. Download this repository with **Code > Download ZIP** and unpack it.
+2. Rename the folder to `rebel-slider` and copy it to `wp-content/plugins/`.
+3. Activate **Rebel Slider** in the Plugins menu.
+
+## Usage
+
+1. Go to **Sliders > Add New Slider** and click **Add images**.
+2. Click a slide to edit its text and transition.
+3. Publish the slider and paste its shortcode into a page or post:
+
+```
+[rebel page_id="123"]
+```
+
+In a theme file:
+
+```php
+<?php echo do_shortcode( '[rebel page_id="123"]' ); ?>
+```
+
+## Code
+
+| Path | Contents |
+| --- | --- |
+| `includes/class-rebel-slider-settings.php` | All settings: defaults, sanitizing, reading and saving |
+| `admin/class-rebel-slider-options.php` | Slider editor, live preview and the list of sliders |
+| `admin/slide-effects.php` | Transitions |
+| `admin/plugin-welcome/` | Getting Started page |
+| `public/class-rebel-slider-function.php` | Slider markup and script |
+| `public/js/rebel-slider-public.js` | [Jssor Slider](https://www.jssor.com), which runs the slider |
+
+The changelog is in [README.txt](README.txt).
+
+## License
+
+GPL-2.0 or later. See [LICENSE.txt](LICENSE.txt).

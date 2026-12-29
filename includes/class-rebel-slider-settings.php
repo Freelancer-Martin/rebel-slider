@@ -70,7 +70,7 @@ class Rebel_Slider_Settings {
 			'Thumbnail_Rows'            => array( 'type' => 'int', 'default' => 2 ),
 			'Thumbnail_SpacingX'        => array( 'type' => 'int', 'default' => 10 ),
 			'Thumbnail_SpacingY'        => array( 'type' => 'int', 'default' => 10 ),
-			'Thumbnail_Orientation'     => array( 'type' => 'choice', 'default' => 1, 'choices' => array( 1, 2 ), 'optional' => true ),
+			'Thumbnail_Orientation'     => array( 'type' => 'choice', 'default' => '', 'choices' => array( 1, 2 ), 'optional' => true ),
 		);
 	}
 
