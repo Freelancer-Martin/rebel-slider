@@ -1,0 +1,224 @@
+/* Rebel Slider - Getting Started page. */
+
+.rsw {
+	--rsw-accent: #2563eb;
+	--rsw-border: #dcdcde;
+	--rsw-muted: #50575e;
+	max-width: 1180px;
+	color: #1d2327;
+}
+
+.rsw h2 {
+	margin: 0 0 16px;
+	font-size: 20px;
+	line-height: 1.3;
+}
+
+.rsw h3 {
+	margin: 0 0 6px;
+	font-size: 15px;
+	line-height: 1.35;
+}
+
+.rsw p {
+	font-size: 14px;
+	line-height: 1.6;
+}
+
+.rsw-section {
+	margin-top: 36px;
+}
+
+.rsw-hero,
+.rsw-card,
+.rsw-steps li {
+	background: #fff;
+	border: 1px solid var(--rsw-border);
+	border-radius: 8px;
+}
+
+/* Hero */
+
+.rsw-hero {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr) minmax(0, 1.35fr);
+	gap: 36px;
+	align-items: center;
+	margin-top: 16px;
+	padding: 32px;
+}
+
+.rsw .rsw-name {
+	margin: 0;
+	font-size: 36px;
+	font-weight: 700;
+	line-height: 1.1;
+	letter-spacing: -0.02em;
+}
+
+.rsw .rsw-version {
+	margin: 8px 0 0;
+	color: var(--rsw-muted);
+	font-size: 13px;
+}
+
+.rsw .rsw-lead {
+	margin: 16px 0 24px;
+	color: var(--rsw-muted);
+	font-size: 16px;
+}
+
+.rsw-actions {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 10px;
+	margin: 0;
+}
+
+.rsw-demo {
+	display: block;
+	width: 100%;
+	aspect-ratio: 1300 / 600;
+	border: 0;
+	border-radius: 6px;
+	background: #f0f0f1;
+}
+
+/* Steps */
+
+.rsw-steps {
+	display: grid;
+	grid-template-columns: repeat(3, minmax(0, 1fr));
+	gap: 16px;
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.rsw-steps li {
+	position: relative;
+	margin: 0;
+	padding: 22px 22px 20px 70px;
+}
+
+.rsw-step-num {
+	position: absolute;
+	top: 20px;
+	left: 20px;
+	width: 34px;
+	height: 34px;
+	border-radius: 50%;
+	background: var(--rsw-accent);
+	color: #fff;
+	font-size: 16px;
+	font-weight: 600;
+	line-height: 34px;
+	text-align: center;
+}
+
+.rsw-steps p,
+.rsw-card p {
+	margin: 0;
+	color: var(--rsw-muted);
+}
+
+/* Your sliders */
+
+.rsw-sliders code,
+.rsw-card code {
+	user-select: all;
+}
+
+.rsw-status {
+	margin-left: 6px;
+	padding: 1px 8px;
+	background: #f0f0f1;
+	border-radius: 999px;
+	color: var(--rsw-muted);
+	font-size: 11px;
+}
+
+/* Cards */
+
+.rsw-columns {
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	gap: 16px;
+}
+
+.rsw-card {
+	padding: 22px 24px;
+}
+
+.rsw-card p + p {
+	margin-top: 10px;
+}
+
+.rsw-effects {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+	margin: 0 0 16px;
+}
+
+.rsw-effects li {
+	margin: 0;
+	padding: 5px 10px;
+	background: #f0f0f1;
+	border-radius: 4px;
+}
+
+.rsw-designs {
+	display: grid;
+	grid-template-columns: repeat(4, minmax(0, 1fr));
+	gap: 12px;
+}
+
+.rsw-designs figure {
+	margin: 0;
+	text-align: center;
+}
+
+.rsw-designs svg {
+	display: block;
+	width: 100%;
+	aspect-ratio: 100 / 56;
+	margin-bottom: 6px;
+	border-radius: 4px;
+	background: linear-gradient(135deg, #8fa5bf, #4a6078);
+}
+
+.rsw-tips {
+	margin: 0;
+	padding-left: 18px;
+	list-style: disc;
+}
+
+.rsw-tips li {
+	margin-bottom: 8px;
+	color: var(--rsw-muted);
+	font-size: 14px;
+	line-height: 1.55;
+}
+
+.rsw .rsw-footer {
+	margin: 32px 0 8px;
+	color: var(--rsw-muted);
+	text-align: center;
+}
+
+@media (max-width: 960px) {
+	.rsw-hero,
+	.rsw-steps,
+	.rsw-columns {
+		grid-template-columns: minmax(0, 1fr);
+	}
+
+	.rsw-hero {
+		padding: 24px 20px;
+	}
+
+	.rsw-demo {
+		order: -1;
+	}
+}
