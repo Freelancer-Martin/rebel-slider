@@ -14,8 +14,8 @@
  * @wordpress-plugin
  * Plugin Name:       Rebel Slider
  * Plugin URI:        https://wordpress.org/plugins/rebel-slider/
- * Description:       Responsive image sliders with text, buttons and transitions. Add images, choose a look, paste a shortcode.
- * Version:           1.5.0
+ * Description:       Responsive image sliders with text, buttons and transitions. Add images, choose a look, add the block.
+ * Version:           1.6.0
  * Requires at least: 5.3
  * Requires PHP:      7.4
  * Author:            Freelancer Martin
@@ -36,7 +36,7 @@ if ( ! defined( 'WPINC' ) ) {
  * Start at version 1.0.0 and use SemVer - https://semver.org
  * Rename this for your plugin and update it as you release new versions.
  */
-define( 'REBEL_SLIDER_VERSION', '1.5.0' );
+define( 'REBEL_SLIDER_VERSION', '1.6.0' );
 define( 'REBEL_SLIDER_FILE', __FILE__ );
 
 /**

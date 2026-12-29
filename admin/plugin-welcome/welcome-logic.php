@@ -73,7 +73,7 @@ function rebel_slider_welcome_page_content() {
 	$steps = array(
 		array( __( 'Add images', 'rebel-slider' ), __( 'Create a slider, give it a name and click "Add images". Every image becomes a slide; drag slides to change their order.', 'rebel-slider' ) ),
 		array( __( 'Choose the look', 'rebel-slider' ), __( 'Click a slide to choose its text design and transition. The preview shows the result right away.', 'rebel-slider' ) ),
-		array( __( 'Publish it', 'rebel-slider' ), __( 'Publish the slider, copy the shortcode from "Show this slider" and paste it into any page or post.', 'rebel-slider' ) ),
+		array( __( 'Publish it', 'rebel-slider' ), __( 'Publish the slider and add the "Rebel Slider" block to a page. Without the block editor, paste the shortcode instead.', 'rebel-slider' ) ),
 	);
 	?>
 	<div class="wrap rsw">
@@ -88,7 +88,7 @@ function rebel_slider_welcome_page_content() {
 					echo esc_html( sprintf( __( 'Version %s', 'rebel-slider' ), REBEL_SLIDER_VERSION ) );
 					?>
 				</p>
-				<p class="rsw-lead"><?php esc_html_e( 'Add your images, pick a transition and paste a shortcode. No coding needed.', 'rebel-slider' ); ?></p>
+				<p class="rsw-lead"><?php esc_html_e( 'Add your images, pick a transition and add the slider to a page. No coding needed.', 'rebel-slider' ); ?></p>
 				<p class="rsw-actions">
 					<a class="button button-primary button-hero" href="<?php echo esc_url( $new_url ); ?>"><?php esc_html_e( 'Create a slider', 'rebel-slider' ); ?></a>
 					<a class="button button-hero" href="<?php echo esc_url( $list_url ); ?>"><?php esc_html_e( 'View all sliders', 'rebel-slider' ); ?></a>

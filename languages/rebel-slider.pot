@@ -8,14 +8,16 @@ msgstr ""
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "MIME-Version: 1.0\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"POT-Creation-Date: 2026-12-29T07:21:59+00:00\n"
-"Project-Id-Version: Rebel Slider 1.5.0\n"
+"POT-Creation-Date: 2026-12-29T07:34:24+00:00\n"
+"Project-Id-Version: Rebel Slider 1.6.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/rebel-slider\n"
 "X-Domain: rebel-slider\n"
 "X-Generator: WP-CLI 3.0.1\n"
 
 #. Plugin Name of the plugin
 #: rebel-slider.php:15
+#: admin/js/rebel-slider-block.js:74
+#: admin/js/rebel-slider-block.js:153
 msgid "Rebel Slider"
 msgstr ""
 
@@ -26,7 +28,7 @@ msgstr ""
 
 #. Description of the plugin
 #: rebel-slider.php:17
-msgid "Responsive image sliders with text, buttons and transitions. Add images, choose a look, paste a shortcode."
+msgid "Responsive image sliders with text, buttons and transitions. Add images, choose a look, add the block."
 msgstr ""
 
 #. Author of the plugin
@@ -133,6 +135,7 @@ msgid "Filter items list"
 msgstr ""
 
 #: admin/class-rebel-slider-admin.php:97
+#: admin/js/rebel-slider-block.js:78
 msgid "slider"
 msgstr ""
 
@@ -214,6 +217,7 @@ msgid "Back to this slide"
 msgstr ""
 
 #: admin/class-rebel-slider-options.php:76
+#: admin/js/rebel-slider-block.js:68
 msgid "Preview could not be loaded."
 msgstr ""
 
@@ -612,7 +616,7 @@ msgid "In a circle"
 msgstr ""
 
 #: admin/class-rebel-slider-options.php:483
-#: admin/class-rebel-slider-options.php:692
+#: admin/class-rebel-slider-options.php:695
 #: admin/plugin-welcome/welcome-logic.php:120
 msgid "Slides"
 msgstr ""
@@ -655,7 +659,7 @@ msgid "Remove"
 msgstr ""
 
 #: admin/class-rebel-slider-options.php:573
-#: admin/class-rebel-slider-options.php:688
+#: admin/class-rebel-slider-options.php:691
 msgid "Image"
 msgstr ""
 
@@ -682,6 +686,7 @@ msgid "Classic designs"
 msgstr ""
 
 #: admin/class-rebel-slider-options.php:608
+#: admin/js/rebel-slider-block.js:134
 msgid "Transition"
 msgstr ""
 
@@ -730,6 +735,7 @@ msgid "Card"
 msgstr ""
 
 #: admin/class-rebel-slider-options.php:657
+#: admin/js/rebel-slider-block.js:50
 msgid "Slider preview"
 msgstr ""
 
@@ -749,42 +755,46 @@ msgstr ""
 msgid "Publish the slider first. Until then it is not shown on your site."
 msgstr ""
 
-#: admin/class-rebel-slider-options.php:674
-msgid "Paste this into a page or post"
+#: admin/class-rebel-slider-options.php:675
+msgid "In the block editor, add the \"Rebel Slider\" block and choose this slider."
 msgstr ""
 
-#: admin/class-rebel-slider-options.php:675
+#: admin/class-rebel-slider-options.php:677
+msgid "Or paste this into a page or post"
+msgstr ""
+
+#: admin/class-rebel-slider-options.php:678
 msgid "For theme files (PHP)"
 msgstr ""
 
-#: admin/class-rebel-slider-options.php:676
+#: admin/class-rebel-slider-options.php:679
 msgid "PHP code"
 msgstr ""
 
-#: admin/class-rebel-slider-options.php:693
+#: admin/class-rebel-slider-options.php:696
 #: admin/plugin-welcome/welcome-logic.php:121
 #: admin/plugin-welcome/welcome-logic.php:186
 msgid "Shortcode"
 msgstr ""
 
-#: admin/class-rebel-slider-options.php:715
+#: admin/class-rebel-slider-options.php:718
 msgid "Your review tells us what to build next. Even a single word is worth gold for us."
 msgstr ""
 
-#: admin/class-rebel-slider-options.php:716
+#: admin/class-rebel-slider-options.php:719
 #: admin/plugin-welcome/welcome-logic.php:202
 msgid "Write your feedback"
 msgstr ""
 
-#: admin/class-rebel-slider-options.php:779
+#: admin/class-rebel-slider-options.php:782
 msgid "Your title here"
 msgstr ""
 
-#: admin/class-rebel-slider-options.php:780
+#: admin/class-rebel-slider-options.php:783
 msgid "Text in the center"
 msgstr ""
 
-#: admin/class-rebel-slider-options.php:781
+#: admin/class-rebel-slider-options.php:784
 msgid "Or on a card"
 msgstr ""
 
@@ -810,7 +820,7 @@ msgid "Publish it"
 msgstr ""
 
 #: admin/plugin-welcome/welcome-logic.php:76
-msgid "Publish the slider, copy the shortcode from \"Show this slider\" and paste it into any page or post."
+msgid "Publish the slider and add the \"Rebel Slider\" block to a page. Without the block editor, paste the shortcode instead."
 msgstr ""
 
 #: admin/plugin-welcome/welcome-logic.php:80
@@ -824,10 +834,11 @@ msgid "Version %s"
 msgstr ""
 
 #: admin/plugin-welcome/welcome-logic.php:91
-msgid "Add your images, pick a transition and paste a shortcode. No coding needed."
+msgid "Add your images, pick a transition and add the slider to a page. No coding needed."
 msgstr ""
 
 #: admin/plugin-welcome/welcome-logic.php:93
+#: admin/js/rebel-slider-block.js:158
 msgid "Create a slider"
 msgstr ""
 
@@ -848,6 +859,8 @@ msgid "Your sliders"
 msgstr ""
 
 #: admin/plugin-welcome/welcome-logic.php:119
+#: admin/js/rebel-slider-block.js:105
+#: admin/js/rebel-slider-block.js:123
 msgid "Slider"
 msgstr ""
 
@@ -891,4 +904,56 @@ msgstr ""
 
 #: admin/plugin-welcome/welcome-logic.php:201
 msgid "Questions or ideas?"
+msgstr ""
+
+#: admin/js/rebel-slider-block.js:62
+msgid "Loading slider…"
+msgstr ""
+
+#: admin/js/rebel-slider-block.js:67
+msgid "This slider has no images yet."
+msgstr ""
+
+#: admin/js/rebel-slider-block.js:75
+msgid "Show one of your sliders."
+msgstr ""
+
+#: admin/js/rebel-slider-block.js:78
+msgid "slideshow"
+msgstr ""
+
+#: admin/js/rebel-slider-block.js:78
+msgid "carousel"
+msgstr ""
+
+#: admin/js/rebel-slider-block.js:91
+msgid "Select a slider"
+msgstr ""
+
+#: admin/js/rebel-slider-block.js:93
+msgid "not published"
+msgstr ""
+
+#: admin/js/rebel-slider-block.js:128
+msgid "This slider is not published, so visitors do not see it."
+msgstr ""
+
+#: admin/js/rebel-slider-block.js:135
+msgid "Replaces the transitions of all slides, for this block only."
+msgstr ""
+
+#: admin/js/rebel-slider-block.js:137
+msgid "As set in the slider"
+msgstr ""
+
+#: admin/js/rebel-slider-block.js:144
+msgid "Edit this slider"
+msgstr ""
+
+#: admin/js/rebel-slider-block.js:155
+msgid "Choose which slider to show."
+msgstr ""
+
+#: admin/js/rebel-slider-block.js:156
+msgid "You have no sliders yet."
 msgstr ""

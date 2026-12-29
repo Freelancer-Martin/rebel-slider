@@ -105,7 +105,8 @@ class Rebel_Slider_Public {
 
 
 	/**
-	 * The [rebel page_id="123"] shortcode.
+	 * The [rebel page_id="123"] shortcode. transition="mosaic" replaces the
+	 * transitions of all slides.
 	 *
 	 * Without an ID the ten latest sliders are shown.
 	 *
@@ -115,6 +116,9 @@ class Rebel_Slider_Public {
 	 */
 	public function rebel_slider_shortcode( $atts = array(), $content = null ) {
 		$atts = array_change_key_case( (array) $atts, CASE_LOWER );
+
+		$transition = isset( $atts['transition'] ) ? (string) $atts['transition'] : '';
+		unset( $atts['transition'] );
 
 		// Version 1.0.0 accepted the ID under any attribute name, e.g. [rebel 123].
 		$id = isset( $atts['page_id'] ) ? $atts['page_id'] : reset( $atts );
@@ -128,11 +132,7 @@ class Rebel_Slider_Public {
 
 		$output = '';
 		foreach ( $post_ids as $post_id ) {
-			if ( ! $this->can_show( $post_id ) ) {
-				continue;
-			}
-			$slider  = new RebelSliderFunction( $post_id, Rebel_Slider_Settings::get( $post_id ), Rebel_Slider_Settings::get_slides( $post_id ) );
-			$output .= '<div class="slider-content">' . $slider->render() . '</div>';
+			$output .= self::slider_html( $post_id, $transition );
 		}
 
 		if ( null !== $content && '' !== $content ) {
@@ -143,10 +143,42 @@ class Rebel_Slider_Public {
 	}
 
 	/**
+	 * @param string $transition Slug of a transition for all slides, or ''.
+	 * @return string The slider, or '' when it may not be shown.
+	 */
+	public static function slider_html( $post_id, $transition = '' ) {
+		if ( ! self::can_show( $post_id ) ) {
+			return '';
+		}
+		$slider = new RebelSliderFunction( $post_id, Rebel_Slider_Settings::get( $post_id ), self::slides( $post_id, $transition ) );
+
+		return '<div class="slider-content">' . $slider->render() . '</div>';
+	}
+
+	/**
+	 * Slides of a slider. An unknown transition changes nothing.
+	 */
+	public static function slides( $post_id, $transition = '' ) {
+		$slides = Rebel_Slider_Settings::get_slides( $post_id );
+		if ( '' === $transition ) {
+			return $slides;
+		}
+
+		foreach ( Rebel_Slider_Options::effects()['modern'] as $name => $code ) {
+			if ( sanitize_title( $name ) === sanitize_title( $transition ) ) {
+				foreach ( $slides as $i => $slide ) {
+					$slides[ $i ]['plugin_effects'] = $code;
+				}
+			}
+		}
+		return $slides;
+	}
+
+	/**
 	 * Published sliders are public; others only for users who may read them.
 	 */
-	private function can_show( $post_id ) {
-		$post = get_post( $post_id );
+	public static function can_show( $post_id ) {
+		$post = $post_id ? get_post( $post_id ) : null;
 
 		return $post
 			&& 'slider' === $post->post_type

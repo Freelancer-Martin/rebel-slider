@@ -4,33 +4,38 @@ Donate link: https://freelancermartin.com
 Tags: slider, slideshow, image slider, responsive slider, carousel
 Requires at least: 5.3
 Tested up to: 7.2
-Stable tag: 1.5.0
+Stable tag: 1.6.0
 Requires PHP: 7.4
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
-Responsive image sliders with text, buttons and transitions. Add images, choose a look, paste a shortcode.
+Responsive image sliders with text, buttons and transitions. Add images, choose a look, add the block.
 
 == Description ==
 
-Rebel Slider makes image sliders without any coding. Add your images, choose a text design and a transition for each slide, and paste the shortcode into a page or post. A live preview shows every change before you save.
+Rebel Slider makes image sliders without any coding. Add your images, choose a text design and a transition for each slide, and add the slider to a page with the block or the shortcode. A live preview shows every change before you save.
 
 = Features =
 
 * Works on phones, tablets and computers, with touch swipe. Text gets larger on small screens.
 * 31 transitions, from a simple fade to a spiral, plus 128 classic ones.
 * Text designs with a title, description and button: left, center, bottom, card and four classic designs.
+* "Rebel Slider" block with a preview of the real slider. It can use another transition than the slider itself.
 * Live preview of the slide you are editing, in computer and phone size.
 * Reorder slides by dragging, duplicate them, or use one transition for all slides.
 * Autoplay, looping, arrows, dots and thumbnails, each can be switched off.
 * Font, text size and colors for each slider.
 * Needs no other plugins.
 
+= Block =
+
+Add the "Rebel Slider" block in the block editor and choose a slider. Needs WordPress 5.6 or newer.
+
 = Shortcode =
 
 `[rebel page_id="123"]`
 
-Replace 123 with the ID of your slider. You can copy the finished shortcode from the list of sliders or from the slider editor. In a theme file use:
+Replace 123 with the ID of your slider. You can copy the finished shortcode from the list of sliders or from the slider editor. Add `transition="mosaic"` to use one transition for all slides in that place. In a theme file use:
 
 `<?php echo do_shortcode( '[rebel page_id="123"]' ); ?>`
 
@@ -52,7 +57,7 @@ The plugin does not load anything from other sites and does not send data anywhe
 2. Activate Rebel Slider in the Plugins menu.
 3. Go to Sliders > Add New Slider and click "Add images".
 4. Click a slide to edit its text and transition.
-5. Publish the slider and paste its shortcode into a page or post.
+5. Publish the slider. Add it to a page or post with the "Rebel Slider" block or the shortcode.
 
 == Frequently Asked Questions ==
 
@@ -83,8 +88,13 @@ Switch one of them off or move it to the side, in the "Arrows & dots" tab.
 7. Transitions, each with a moving picture and a demo.
 8. Arrows, dots and thumbnails.
 9. The Getting Started page.
+10. The "Rebel Slider" block in the block editor.
 
 == Changelog ==
+
+= 1.6.0 =
+* New "Rebel Slider" block with a preview of the slider in the block editor.
+* One transition for the whole slider in one place: in the block, or `transition="mosaic"` in the shortcode.
 
 = 1.5.0 =
 * Twelve more transitions, grouped by type.
@@ -129,5 +139,5 @@ Switch one of them off or move it to the side, in the "Arrows & dots" tab.
 
 == Upgrade Notice ==
 
-= 1.5.0 =
-Works with PHP 8, needs no other plugins and has security fixes. Sliders made with 1.0.0 are kept.
+= 1.6.0 =
+New block for the block editor. Works with PHP 8, needs no other plugins and has security fixes. Sliders made with 1.0.0 are kept.

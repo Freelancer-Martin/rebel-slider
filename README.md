@@ -2,7 +2,7 @@
 
 [Plugin page on wordpress.org](https://wordpress.org/plugins/rebel-slider/)
 
-A WordPress plugin for responsive image sliders with text, buttons and transitions. Add images, choose a look, paste a shortcode.
+A WordPress plugin for responsive image sliders with text, buttons and transitions. Add images, choose a look, add the block.
 
 ![A slider with a title, text and button](.wordpress-org/screenshot-1.jpg)
 
@@ -10,6 +10,7 @@ A WordPress plugin for responsive image sliders with text, buttons and transitio
 
 - 31 transitions, from a simple fade to a spiral, plus 128 classic ones
 - Text designs with a title, description and button
+- "Rebel Slider" block with a preview of the real slider
 - Live preview of the slide you are editing, in computer and phone size
 - Slides can be dragged into order and duplicated
 - Autoplay, looping, arrows, dots and thumbnails
@@ -33,11 +34,13 @@ A WordPress plugin for responsive image sliders with text, buttons and transitio
 
 1. Go to **Sliders > Add New Slider** and click **Add images**.
 2. Click a slide to edit its text and transition.
-3. Publish the slider and paste its shortcode into a page or post:
+3. Publish the slider and add the **Rebel Slider** block to a page, or paste the shortcode:
 
 ```
 [rebel page_id="123"]
 ```
+
+Add `transition="mosaic"` to use one transition for all slides in that place.
 
 In a theme file:
 
@@ -51,6 +54,7 @@ In a theme file:
 | --- | --- |
 | `includes/class-rebel-slider-settings.php` | All settings: defaults, sanitizing, reading and saving |
 | `admin/class-rebel-slider-options.php` | Slider editor, live preview and the list of sliders |
+| `admin/class-rebel-slider-block.php` | Block for the block editor |
 | `admin/slide-effects.php` | Transitions |
 | `admin/plugin-welcome/` | Getting Started page |
 | `public/class-rebel-slider-function.php` | Slider markup and script |

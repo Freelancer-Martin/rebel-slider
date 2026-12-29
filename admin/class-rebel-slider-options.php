@@ -671,7 +671,10 @@ class Rebel_Slider_Options {
 		if ( 'publish' !== $post->post_status ) {
 			echo '<p>' . esc_html__( 'Publish the slider first. Until then it is not shown on your site.', 'rebel-slider' ) . '</p>';
 		}
-		$row( 'rs-shortcode', __( 'Paste this into a page or post', 'rebel-slider' ), $shortcode );
+		if ( class_exists( 'WP_Block_Type_Registry' ) && WP_Block_Type_Registry::get_instance()->is_registered( Rebel_Slider_Block::NAME ) ) {
+			echo '<p>' . esc_html__( 'In the block editor, add the "Rebel Slider" block and choose this slider.', 'rebel-slider' ) . '</p>';
+		}
+		$row( 'rs-shortcode', __( 'Or paste this into a page or post', 'rebel-slider' ), $shortcode );
 		echo '<details class="rs-advanced"><summary>' . esc_html__( 'For theme files (PHP)', 'rebel-slider' ) . '</summary>';
 		$row( 'rs-php-code', __( 'PHP code', 'rebel-slider' ), "<?php echo do_shortcode( '" . $shortcode . "' ); ?>" );
 		echo '</details>';
@@ -796,9 +799,9 @@ class Rebel_Slider_Options {
 	}
 
 	/**
-	 * Full HTML document for the preview iframe, or '' without images.
+	 * Full HTML document for a preview iframe, or '' without images.
 	 */
-	private static function preview_html( $post_id, array $settings, array $slides ) {
+	public static function preview_html( $post_id, array $settings, array $slides ) {
 		$slider = new RebelSliderFunction( $post_id, $settings, $slides );
 		$markup = $slider->render();
 		if ( '' === $markup ) {
