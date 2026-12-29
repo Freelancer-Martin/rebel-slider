@@ -14,6 +14,7 @@ return array(
 		'Slow fade' => '{$Duration:2000,$Opacity:2}',
 		'Slide' => '{$Duration:900,x:1,$Easing:$Jease$.$InOutQuart,$Brother:{$Duration:900,x:-1,$Easing:$Jease$.$InOutQuart}}',
 		'Slide up' => '{$Duration:900,y:1,$Easing:$Jease$.$InOutQuart,$Brother:{$Duration:900,y:-1,$Easing:$Jease$.$InOutQuart}}',
+		'Slide down' => '{$Duration:900,y:-1,$Easing:$Jease$.$InOutQuart,$Brother:{$Duration:900,y:1,$Easing:$Jease$.$InOutQuart}}',
 		'Cover' => '{$Duration:900,x:0.3,$SlideOut:true,$ZIndex:-10,$Easing:$Jease$.$OutCubic,$Brother:{$Duration:900,x:-1,$Easing:$Jease$.$InCubic}}',
 		'Zoom in' => '{$Duration:1100,$Zoom:2.3,$SlideOut:true,$Easing:{$Zoom:$Jease$.$Swing,$Opacity:$Jease$.$Linear},$Opacity:2}',
 		'Zoom out' => '{$Duration:1200,$Zoom:2.2,$Easing:{$Zoom:$Jease$.$InCubic,$Opacity:$Jease$.$Linear},$Opacity:2}',
@@ -22,6 +23,12 @@ return array(
 		'Open from center' => '{$Duration:1000,$Clip:3,$Easing:$Jease$.$InOutCubic}',
 		'Strips' => '{$Duration:600,$Delay:60,$Cols:10,$Opacity:2,$Formation:$JssorSlideshowFormations$.$FormationStraight,$Assembly:264}',
 		'Mosaic' => '{$Duration:500,$Delay:30,$Cols:10,$Rows:5,$Opacity:2,$Formation:$JssorSlideshowFormations$.$FormationRandom}',
+		'Reveal' => '{$Duration:900,x:1,$SlideOut:true,$Easing:$Jease$.$InOutCubic}',
+		'Curtain' => '{$Duration:1000,$Clip:3,$SlideOut:true,$Easing:$Jease$.$InOutCubic}',
+		'Split' => '{$Duration:1000,x:1,$Rows:2,$ChessMode:{$Row:3},$Easing:$Jease$.$InOutCubic}',
+		'Blinds' => '{$Duration:800,$Delay:50,$Cols:8,$Clip:1,$Formation:$JssorSlideshowFormations$.$FormationStraight,$Assembly:264,$Easing:$Jease$.$InOutQuad}',
+		'Diagonal' => '{$Duration:500,$Delay:50,$Cols:10,$Rows:5,$Opacity:2,$Formation:$JssorSlideshowFormations$.$FormationStraightStairs,$Assembly:2049}',
+		'Spiral' => '{$Duration:500,$Delay:25,$Cols:10,$Rows:5,$Opacity:2,$Formation:$JssorSlideshowFormations$.$FormationSwirl}',
 	),
 	// Offered since version 1.0.0; kept so that saved sliders stay the same.
 	'classic' => array(

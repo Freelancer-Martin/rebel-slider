@@ -27,6 +27,8 @@ class Rebel_Slider_Settings {
 	 * Slider options; the meta key is PREFIX + the array key.
 	 *
 	 * type: int | choice | color | css
+	 * new:      default of new sliders, where it differs from what saved sliders
+	 *           without a value have always used.
 	 * optional: an empty value is meaningful ("not shown" / "not set") and is
 	 *           not replaced by the default on saved sliders.
 	 */
@@ -38,7 +40,7 @@ class Rebel_Slider_Settings {
 			'slide_idles'               => array( 'type' => 'int', 'default' => 3000 ),
 			'slide_durations'           => array( 'type' => 'int', 'default' => 500 ),
 			'Pause_On_Hover'            => array( 'type' => 'choice', 'default' => 1, 'choices' => array( 0, 1, 2, 3, 4, 8, 12 ) ),
-			'Fill_Mode'                 => array( 'type' => 'choice', 'default' => 0, 'choices' => array( 0, 1, 2, 4, 5 ) ),
+			'Fill_Mode'                 => array( 'type' => 'choice', 'default' => 0, 'new' => 2, 'choices' => array( 0, 1, 2, 4, 5 ) ),
 			'Slide_Width'               => array( 'type' => 'int', 'default' => 0 ),
 			'Slide_Height'              => array( 'type' => 'int', 'default' => 0 ),
 			'Play_Orientation'          => array( 'type' => 'choice', 'default' => 1, 'choices' => array( 1, 2 ) ),
@@ -100,8 +102,13 @@ class Rebel_Slider_Settings {
 		return array( 'none', 'left', 'center', 'bottom', 'card', 'effect-1', 'effect-2', 'effect-3', 'effect-4' );
 	}
 
+	/** Settings of a new slider. */
 	public static function defaults() {
-		return wp_list_pluck( self::fields(), 'default' );
+		$defaults = array();
+		foreach ( self::fields() as $key => $field ) {
+			$defaults[ $key ] = isset( $field['new'] ) ? $field['new'] : $field['default'];
+		}
+		return $defaults;
 	}
 
 	public static function slide_defaults() {

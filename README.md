@@ -6,7 +6,7 @@ A WordPress plugin for responsive image sliders with text, buttons and transitio
 
 ## Features
 
-- 12 transitions, from a simple fade to a mosaic, plus 128 classic ones
+- 19 transitions, from a simple fade to a spiral, plus 128 classic ones
 - Text designs with a title, description and button
 - Live preview of the slide you are editing, in computer and phone size
 - Slides can be dragged into order and duplicated

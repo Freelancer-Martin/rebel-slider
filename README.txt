@@ -3,7 +3,7 @@ Donate link: http://developerforwebsites.com
 Tags: slider, slideshow, image slider, responsive slider, carousel
 Requires at least: 5.3
 Tested up to: 7.2
-Stable tag: 1.3.0
+Stable tag: 1.4.0
 Requires PHP: 7.4
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
@@ -17,7 +17,7 @@ Rebel Slider makes image sliders without any coding. Add your images, choose a t
 = Features =
 
 * Works on phones, tablets and computers, with touch swipe. Text gets larger on small screens.
-* 12 transitions, from a simple fade to a mosaic, plus 128 classic ones.
+* 19 transitions, from a simple fade to a spiral, plus 128 classic ones.
 * Text designs with a title, description and button: left, center, bottom, card and four classic designs.
 * Live preview of the slide you are editing, in computer and phone size.
 * Reorder slides by dragging, duplicate them, or use one transition for all slides.
@@ -65,6 +65,10 @@ Choose it on one slide and click "Use for all slides".
 Switch one of them off or move it to the side, in the "Arrows & dots" tab.
 
 == Changelog ==
+
+= 1.4.0 =
+* Seven more transitions: Slide down, Reveal, Curtain, Split, Blinds, Diagonal and Spiral.
+* New sliders keep the proportions of the images (image fit "Cover"). Saved sliders are unchanged.
 
 = 1.3.0 =
 * Simpler slider screen: slides in a row, one open at a time, transitions as moving cards, switches and sliders instead of lists and milliseconds.
